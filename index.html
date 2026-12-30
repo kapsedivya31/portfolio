@@ -94,6 +94,14 @@
   input::placeholder,textarea::placeholder{color:#8da2b9}
   .contact .btn.primary{background:var(--teal);border-color:var(--teal)}
   footer{padding:28px 0 46px;color:var(--muted);font-size:.88rem;text-align:center}
+
+  .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:26px}
+  .mcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+  .mcard h3{margin:0;font-size:1.2rem;color:var(--navy)} .mcard .kicker{color:var(--teal);font-weight:600;font-size:.9rem;margin:2px 0 12px}
+  .mcard img{width:100%;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}
+  .mcard ul{margin:0 0 8px;padding-left:19px;font-size:.94rem} .mcard li{margin-bottom:5px}
+  .photo img{object-position:center top}
+  @media(max-width:820px){.more{grid-template-columns:1fr}}
   @media(max-width:820px){
     .hero .wrap{grid-template-columns:1fr} .photo{order:-1;width:170px;height:170px;font-size:3rem;justify-self:start}
     .cards{grid-template-columns:1fr} .flip,.inner{min-height:760px}
@@ -243,6 +251,37 @@
   </div>
 </div></section>
 
+
+<section id="more"><div class="wrap">
+  <h2>More projects</h2>
+  <p class="sub">Earlier B.Tech work, in machine learning and translation.</p>
+  <div class="more">
+    <div class="mcard">
+      <h3>English to Hindi and Gujarati Translation: Evaluation and Web App</h3>
+      <div class="kicker">NLP · IndicTrans2 · Flask · 2025</div>
+      <img src="translate_ui.jpg" alt="Web interface that translates English text into Gujarati" loading="lazy">
+      <ul>
+        <li>Evaluated the IndicTrans2 (1B) model on three public benchmarks (IN22-Gen, FLORES+, WMT14 and WMT19) using BLEU, chrF and COMET.</li>
+        <li>On FLORES+, scores were BLEU 36.5, chrF 60.8, COMET 0.82 for Hindi and BLEU 26.9, chrF 58.9, COMET 0.89 for Gujarati.</li>
+        <li>Built a Flask web app where a user types English text, picks Hindi or Gujarati and gets a translation.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>Hugging Face Transformers</span><span>Flask</span><span>BLEU / chrF / COMET</span></div>
+      <div class="links"><a href="https://github.com/kapsedivya31/Kid-s-Language-Explorer">Code and README</a></div>
+    </div>
+    <div class="mcard">
+      <h3>Delhi AQI Analysis and Prediction</h3>
+      <div class="kicker">Machine learning · Power BI · Team project, B.Tech 2024</div>
+      <ul>
+        <li>Co-authored a paper on Delhi air quality, 2017 to 2023: pollutant levels, seasons, weather factors and the effect of the COVID-19 lockdowns.</li>
+        <li>Cleaned the dataset, ran descriptive statistics and correlation analysis, and trained a Random Forest Regressor to predict AQI.</li>
+        <li>Built a Power BI dashboard (pie, donut, bar and line charts with KPI cards) for exploring the data.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>Random Forest</span><span>Correlation analysis</span><span>Power BI</span></div>
+      <div class="links"><a href="https://github.com/kapsedivya31/AQI-Prediction-and-Analysis-">Dashboard and paper</a></div>
+    </div>
+  </div>
+</div></section>
+
 <section id="stack"><div class="wrap">
   <h2>Technical stack</h2>
   <p class="sub">Only tools I have used in the projects above or at Jio.</p>
@@ -252,7 +291,7 @@
     <div><h4>Statistics</h4><div class="tags"><span>Kruskal-Wallis</span><span>Mann-Whitney</span><span>Spearman</span><span>Holm correction</span><span>XIRR</span><span>Max drawdown</span></div></div>
     <div><h4>Data work</h4><div class="tags"><span>Cleaning and validation</span><span>API data pulls</span><span>Sensitivity analysis</span></div></div>
     <div><h4>Domain</h4><div class="tags"><span>UPI payments</span><span>NPCI data</span><span>Mutual fund SIPs</span><span>AMFI data</span></div></div>
-    <div><h4>Other</h4><div class="tags"><span>Git and GitHub</span><span>Linux</span><span>PyTorch</span><span>GCP</span><span>FFmpeg</span></div></div>
+    <div><h4>Other</h4><div class="tags"><span>Git and GitHub</span><span>Linux</span><span>PyTorch</span><span>Flask</span><span>Hugging Face</span><span>GCP</span><span>FFmpeg</span></div></div>
   </div>
 </div></section>
 
